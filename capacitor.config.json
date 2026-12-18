@@ -1,0 +1,6 @@
+{
+  "appId": "com.marwane.tradebook",
+  "appName": "Daftar Al Hirafi",
+  "webDir": ".",
+  "bundledWebRuntime": false
+}
